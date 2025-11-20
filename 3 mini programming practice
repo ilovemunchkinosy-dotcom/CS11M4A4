@@ -1,0 +1,8 @@
+# Ask user for radius
+radius_input = input("Enter the radius of the circle (number only): ")
+
+# Convert to integer
+radius = int(radius_input)
+
+# Calculate area
+area = math.pi * (radius ** 2)
